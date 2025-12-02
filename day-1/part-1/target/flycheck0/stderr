@@ -1,0 +1,5 @@
+error: failed to parse manifest at `C:\Users\herod\Workplace\Rust\Advent-of-code-2025\day-1\Cargo.toml`
+
+Caused by:
+  no targets specified in the manifest
+  either src/lib.rs, src/main.rs, a [lib] section, or [[bin]] section must be present
